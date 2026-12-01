@@ -1,0 +1,112 @@
+/* The switcher's look. Colours come from the switcher-dark / switcher-light themes in look.py, so a light
+   terminal only needs the other theme; the rows themselves are coloured in look.py. */
+
+Screen {
+    background: $background;
+    color: $foreground;
+}
+
+/* Nothing may wrap: a wrapped row would push every line below it off by one, and clicks find rows by line. */
+#title, AgentList, #footer, #usage {
+    text-wrap: nowrap;
+    text-overflow: clip;
+}
+
+#title {
+    height: 1;
+    margin-bottom: 1;
+}
+
+AgentList {
+    height: 1fr;
+}
+
+FilterInput {
+    display: none;
+    height: 3;
+    border: round $accent;
+    background: $background;
+    padding: 0 1;
+}
+
+FilterInput:focus {
+    border: round $accent;
+    background-tint: $foreground 0%;
+}
+
+#footer {
+    height: 2;
+    border-top: solid $panel-lighten-1;
+}
+
+#usage {
+    height: auto;
+}
+
+/* Popups: a centred box with an accent border, a bold title and a one-line key hint at the bottom. */
+AskScreen, PickScreen, KeysScreen {
+    align: center middle;
+    background: $background 60%;
+}
+
+.popup {
+    width: 90%;
+    max-width: 70;
+    height: auto;
+    max-height: 90%;
+    border: round $accent;
+    background: $surface;
+    padding: 0 1;
+}
+
+KeysScreen .popup {
+    width: 100%;
+    max-width: 48;
+}
+
+KeysScreen VerticalScroll {
+    height: auto;
+    scrollbar-size-vertical: 1;
+}
+
+.popup-title {
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+.popup-hint {
+    margin-top: 1;
+    color: $text-muted;
+}
+
+.popup OptionList {
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+    height: auto;
+    max-height: 20;
+    border: none;
+    padding: 0;
+    background: $surface;
+}
+
+.popup OptionList:focus {
+    border: none;
+    background-tint: transparent;
+}
+
+.popup OptionList > .option-list--option-highlighted {
+    background: $panel;
+    color: $foreground;
+    text-style: none;
+}
+
+.popup Input {
+    border: round $panel-lighten-1;
+    background: $surface;
+}
+
+.popup Input:focus {
+    border: round $accent;
+    background-tint: $foreground 0%;
+}

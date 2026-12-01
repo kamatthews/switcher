@@ -1,0 +1,39 @@
+
+ ▐▛███▛█   Claude Code v2.1.302
+▝▜██████▀  Sonnet 5.5 with high effort · Claude Team
+ ▝▝   ▝▝   /tmp/probe
+
+
+❯ Create a file named hello.txt containing hi
+
+  Thought for 5s
+
+● Write(hello.txt)
+  ⎿  User rejected write to hello.txt
+      1 hi
+
+✻ Baked for 5s · done 3:46 AM · 1 monitor still running
+
+❯ Use the AskUserQuestion tool to ask me whether I prefer tea or coffee
+
+● User declined to answer questions
+  ⎿  · Do you prefer tea or coffee? (Tea / Coffee)
+
+✻ Crunched for 2s · done 3:46 AM · 1 monitor still running
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                      ● high · /effort
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  user@host:/tmp/probe                6% [ Sonnet 5.5 ] 12%/5h→1h00m | 34%/7d→1d0h
+  ⏸ manual mode on · 1 monitor

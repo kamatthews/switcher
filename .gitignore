@@ -1,0 +1,6 @@
+*.swp
+.claude/worktrees/
+.superpowers/
+__pycache__/
+.pytest_cache/
+.venv/

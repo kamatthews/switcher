@@ -1,0 +1,28 @@
+[project]
+name = "blur-switcher"
+description = "One tmux screen for managing Claude agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version"]
+requires-python = ">=3.12"
+dependencies = ["textual==8.2.8"]
+
+[project.scripts]
+switcher = "switcher.__main__:cli"
+
+[dependency-groups]
+dev = ["pytest==9.0.2"]
+
+# Pinned exactly so a build on another machine cannot pick up a different backend release.
+[build-system]
+requires = ["hatchling==1.32.4", "hatch-vcs==0.5.0"]
+build-backend = "hatchling.build"
+
+# The git tag is the version (v2.0.0 builds 2.0.0), so a release is only a tag and no file can disagree with it.
+[tool.hatch.version]
+source = "vcs"
+fallback-version = "0.0.0+unknown"
+
+[tool.hatch.build.targets.wheel]
+packages = ["switcher"]
